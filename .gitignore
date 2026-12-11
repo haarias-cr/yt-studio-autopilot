@@ -2,6 +2,7 @@
 profile/
 secrets/
 *.env
+!.env.example
 .env
 token*.json
 client_secret*.json
