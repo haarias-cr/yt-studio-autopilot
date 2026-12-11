@@ -1,0 +1,15 @@
+# your sign-in and credentials: never commit these
+profile/
+secrets/
+*.env
+.env
+token*.json
+client_secret*.json
+# generated
+shots/
+*.png
+node_modules/
+__pycache__/
+*.pyc
+.browser.lock
+out/

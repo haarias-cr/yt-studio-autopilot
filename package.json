@@ -1,0 +1,18 @@
+{
+  "name": "yt-studio-autopilot",
+  "version": "0.1.0",
+  "description": "Automate the YouTube Studio chores the Data API can't do (or can't afford): uploads, related videos, publishing and captions without quota.",
+  "license": "MIT",
+  "private": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "login": "node studio/login.js",
+    "upload": "node studio/upload.js",
+    "related": "node studio/related.js",
+    "publish": "node studio/publish.js",
+    "captions": "node studio/captions.js",
+    "status": "node studio/status.js",
+    "list-shorts": "node studio/list-shorts.js"
+  },
+  "dependencies": { "playwright-core": "^1.57.0" }
+}
